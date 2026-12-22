@@ -19,4 +19,4 @@ All neural models take 256 × 256 RGB images, resized with nearest-neighbour int
 - XGBoost stores its trees in `xgboost.json`. The training sample means and scales are in `scaler.json` and the exact input order is in `features.json`.
 - `gaussian-nb.npz` contains per-class means, variances, priors and labels for flattened 32 × 32 RGB images. Its loader uses NumPy with pickle disabled.
 
-The team archive contained the training code for these six models. This edition refits them and supplies the fitted artifacts. See [checksums.json](checksums.json) for bundled files and [vision.json](vision.json) for the eight release assets. Retraining writes to `runs/` by default and leaves these reference models in place.
+Our original project included training code for these six models. This folder contains fresh fits of those models so you can run predictions immediately. See [checksums.json](checksums.json) for bundled files and [vision.json](vision.json) for the eight release assets. Retraining writes to `runs/` by default and leaves these reference models in place.
