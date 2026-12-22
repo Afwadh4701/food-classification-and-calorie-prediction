@@ -1,0 +1,50 @@
+{
+  "efficientnetb0": {
+    "best": {
+      "file": "EfficientNetB0-BestModel.keras",
+      "bytes": 42431886,
+      "sha256": "87bb01b0669cf2929db98abf09032dc0a6f7ab01ede142872aa1cedffb69796d"
+    },
+    "final": {
+      "file": "FINAL-EFFICIENTNETB0.keras",
+      "bytes": 42431886,
+      "sha256": "e9e918bebef2621f71bdc49964c7245bea77a3d12f5993079cc5e07696da7506"
+    }
+  },
+  "resnet50": {
+    "final": {
+      "file": "FINAL-RESNET50.keras",
+      "bytes": 228052674,
+      "sha256": "76acab1157800d1b047fe7a6645802589224b7ad64f6692eb1569d61c1ebc46e"
+    },
+    "best": {
+      "file": "ResNet50-BestModel.keras",
+      "bytes": 245969638,
+      "sha256": "37713f1cf1074e8c890c758d57ebad206add7fddf9dfa9a5c3e6b21729eec7a9"
+    }
+  },
+  "densenet121": {
+    "best": {
+      "file": "Densenet121-BestModel.keras",
+      "bytes": 42623351,
+      "sha256": "392708d69d35cdd5a8bede1cce83f5016f227d9b4ea8333bb40b1ae2576003a6"
+    },
+    "final": {
+      "file": "FINAL-DENSENET121.keras",
+      "bytes": 42623351,
+      "sha256": "5be5f96780934be994c082791927f74f346cde686c8543c54f4cad6ef2799da1"
+    }
+  },
+  "cnn": {
+    "final": {
+      "file": "FINAL-TRADITIONALCNN.keras",
+      "bytes": 206097811,
+      "sha256": "28400f2ef3653e03374eaa527f428695d464b88c470c1e6fdef71654a7d136c8"
+    },
+    "best": {
+      "file": "TraditionalCNN-BestModel.keras",
+      "bytes": 206097811,
+      "sha256": "53bbe07ed7b61c920b3cbf7295868b68c8c4e97bf440b1cb845acdf4cc7a1820"
+    }
+  }
+}
