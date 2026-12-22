@@ -6,8 +6,6 @@ A photo of a pizza can tell us what food is on the plate. Estimating its calorie
 
 [Try the models](#try-the-models) · [Download trained networks](https://github.com/Afwadh4701/food-classification-and-calorie-prediction/releases/tag/v1.0.0) · [Explore the notebooks](notebooks) · [Data sources](data/README.md) · [Team](#team)
 
-![Random Forest predictions against 69 held-out labels and original test accuracy for all five food classifiers. EfficientNetB0 scored 88.27%.](results/overview.png)
-
 ## Try the models
 
 Use Python 3.12 in a fresh virtual environment. Run the commands from the repository root.
@@ -49,6 +47,10 @@ For a lightweight baseline, `python classify.py photo.jpg --model naive-bayes` w
 
 ## Calorie regression
 
+![Feature importance for Decision Tree, Random Forest, Gradient Boosting and XGBoost](results/regression-feature-importance.jpg)
+
+*Original figure from the Group 6 report, page 8. Total fat and calories from fat rank highest in the Random Forest model.*
+
 [Explore the data](notebooks/01-nutrition.ipynb) · [Train and compare the models](notebooks/02-calorie-models.ipynb) · [Inspect individual predictions](results/test_predictions.csv)
 
 The team table contains **455 menu items across seven restaurants**. The model uses 13 numeric measurements and 16 category indicators. Restaurant and item names are excluded. Each split has 318 training, 68 validation and 69 test records.
@@ -89,12 +91,11 @@ The [data notes](data/README.md) explain how to supply images for training, why 
 python -m unittest -v
 python calories.py train
 python calories.py train --shared-split --output runs/common
-python plot_results.py
 ```
 
-The first training run reproduces the coursework split choices. The second uses identical rows across models. The commands save new models and metrics under `runs/`. The plot script reads the checked-in results. To run the notebooks interactively, install JupyterLab in the same environment and run `jupyter lab`.
+The first training run reproduces the coursework split choices. The second uses identical rows across models. The commands save new models and metrics under `runs/`. To run the notebooks interactively, install JupyterLab in the same environment and run `jupyter lab`.
 
-This edition consolidates the overlapping regression notebooks, replaces machine-specific paths, and preserves the original image plots. The [repository models](models) include newly fitted calorie regressors and the Gaussian baseline. The [release](https://github.com/Afwadh4701/food-classification-and-calorie-prediction/releases/tag/v1.0.0) preserves the team's original Keras exports and checkpoints. Forks can use the same download links.
+This edition consolidates the overlapping regression notebooks, replaces machine-specific paths, and preserves the team's original figures. The [repository models](models) include newly fitted calorie regressors and the Gaussian baseline. The [release](https://github.com/Afwadh4701/food-classification-and-calorie-prediction/releases/tag/v1.0.0) preserves the team's original Keras exports and checkpoints. Forks can use the same download links.
 
 ## Team
 
