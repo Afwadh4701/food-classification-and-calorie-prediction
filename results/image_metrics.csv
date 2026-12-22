@@ -1,0 +1,6 @@
+model,test_images,accuracy,weighted_f1,weighted_precision,weighted_recall,macro_auc
+EfficientNetB0,2182,0.8827,0.8824,0.8830,0.8827,0.9925
+ResNet50,2182,0.8203,0.8197,0.8238,0.8203,0.9868
+DenseNet121,2182,0.5907,0.5845,0.5863,0.5907,0.9330
+Traditional CNN,2182,0.4166,0.4068,0.4125,0.4166,0.8792
+Gaussian NB,2182,0.1563,0.1365,0.1683,0.1563,0.6533
