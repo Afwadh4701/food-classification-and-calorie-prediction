@@ -1,5 +1,7 @@
 # Food classification and calorie prediction
 
+**[Read the case study](https://afwadh4701.github.io/#project/food-recognition)**
+
 **Data Mining and Machine Learning · Group 6 · Heriot-Watt University Dubai · 2025**
 
 We used nutrition labels to estimate the calories in fast-food items and photographs to identify 17 food categories. We evaluated five models for each task.
@@ -35,6 +37,12 @@ I got a mean absolute error of **22.48 kcal with XGBoost** and **23.41 kcal with
 In our original experiments, we selected the test set first for Gradient Boosting and the training set first for the other models. That meant Gradient Boosting saw different test items. In a [follow-up comparison using the same 69 items](results/shared_split.csv), Gradient Boosting had the lowest mean absolute error at **19.59 kcal**.
 
 I interpret the high R² scores with some caution because calories from fat already account for part of the total we wanted to predict. We also had one nutrition profile in both the training and test sets. We didn’t test how well these models generalise to a new restaurant.
+
+## Check my predictions
+
+I used the same 69 test items for Random Forest and XGBoost. To inspect a specific miss, filter [the predictions](results/test_predictions.csv) by model and match the row number across the two sets. The absolute difference between the predicted and labelled calories gives the error in kcal for that item.
+
+The [regression table](results/regression.csv) separates training, validation and test scores. The [image results](results/image_metrics.csv) use a separate set of photographs. Our image classifiers predict food categories. They cannot estimate the energy in a photographed portion.
 
 ## Image classification
 
